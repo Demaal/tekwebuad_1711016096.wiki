@@ -3,7 +3,7 @@
 Node.js adalah platform perangkat lunak pada sisi peladen dan aplikasi jaringan. Ditulis dengan bahasa JavaScript dan dijalankan pada Windows, Mac OS X, dan Linux tanpa perubahan kode program.
 
 
-### Ekosistem Sistem Operasi Pada Perangkat Anda### 
+### Ekosistem Sistem Operasi Pada Perangkat Anda
 
 Sistem operasi stand alone
 Sistem yang pertama adalah stand alone, masuk dari stand alone ini adalah sistem operasi tersebut memang sudah sangat lengkap, dapat berdiri sendiri serta mampu untuk digunakan sebagai single user dan juga multi user. Sistem operasi stand alone ini juga mempunyai beberapa fitur tertentu dimana sistem operasinya sudah kita kenal yakni seperti windows, linux dan juga OS mac yang mana merupakan contoh dari sebuah sistem operasi stand alone.
@@ -49,4 +49,3 @@ Kedua perintah di atas berfungsi untuk mengecek nomor versi  nodejs dan npm. Apa
 
 
 ###  Cantumkan hasil instalasi berupa screenshot versi nodejs dan npm yang berhasil dipasang
-
