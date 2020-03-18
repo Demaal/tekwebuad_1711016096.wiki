@@ -1,5 +1,3 @@
-Welcome to the tekwebuad_1711016096 wiki!
-
 ### Node.js
 
 Node.js adalah platform perangkat lunak pada sisi peladen dan aplikasi jaringan. Ditulis dengan bahasa JavaScript dan dijalankan pada Windows, Mac OS X, dan Linux tanpa perubahan kode program.
