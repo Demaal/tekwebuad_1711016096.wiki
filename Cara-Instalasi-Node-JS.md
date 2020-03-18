@@ -49,3 +49,10 @@ Kedua perintah di atas berfungsi untuk mengecek nomor versi  nodejs dan npm. Apa
 
 
 ###  Cantumkan hasil instalasi berupa screenshot versi nodejs dan npm yang berhasil dipasang
+Versi yang saya gunakan adalah
+
+## $npm -v
+6.11.3
+
+## $node -v
+v10.17.0
