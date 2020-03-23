@@ -30,7 +30,10 @@ setelah project berhasil dibuat, kita disuruh membuat file baru dengan nama "hal
 ![hal](https://user-images.githubusercontent.com/62334243/77304743-74dcc900-6d27-11ea-81f6-54992616f7cd.PNG)
 
 setelah itu edit pada file 'halaman-utama.html' seperti berikut
-![asdsa](https://user-images.githubusercontent.com/62334243/77304758-7a3a1380-6d27-11ea-84b2-12754d437d57.PNG)
+![sss](https://user-images.githubusercontent.com/62334243/77304762-7c03d700-6d27-11ea-8873-75a3730577f1.PNG)
+
+setelah diisi, buka file "app.component.ts" lalu ubah bagian templateURl menjadi nama file yang baru dibuat tadi, contoh sebagai berikut.
+![asdsa](https://user-images.githubusercontent.com/62334243/77305082-01878700-6d28-11ea-9918-41be9b4e940b.PNG)
 
 
 
