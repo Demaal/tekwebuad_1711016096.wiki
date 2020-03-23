@@ -1,0 +1,23 @@
+## Persiapan
+Terdapat tiga hal yang harus kita pastikan sebelum melakukan installasi angular cli yaitu
+
+1. Node. Versi yang dibutuhkan adalah 6.9.0+. Silahkan menuju ke https://nodejs.org/en untuk mendownload dan install 
+   nodejs.Simpel cukup ikuti wizard. Dengan menginstall node maka secara otomatis menginstall npm.
+2. Npm (node package manager). Versi yang dibutuhkan adalah 3+
+3. Git untuk memastikan versi node dan bukti bahwa node telah terinstall anda dapat menggunakan perintah
+
+## node -v
+untuk memastikan versi npm dan bukti bahwa npm telah terinstall  anda dapat menggunakan perintah
+
+## npm -v
+untuk memastikan versi git dan bukti bahwa git telah terinstall  anda dapat menggunakan perintah
+
+## git --version
+ini adalah hasil pada local machine(laptop yang digunakan) kami
+
+untuk menginstall angular cli maka gunakanlah perintah dibawah ini.
+
+## **npm install -g @angular/cli**
+setelah proses installasi pastikan angular cli telah terinstall dengan benar dan cek kembali versinnya dengan menggunakan perintah
+
+ng -v
