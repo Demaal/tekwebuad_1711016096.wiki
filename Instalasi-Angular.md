@@ -23,3 +23,5 @@ setelah proses installasi pastikan angular cli telah terinstall dengan benar dan
 ng -v
 ![Ang](https://user-images.githubusercontent.com/62334243/77300140-22e47500-6d20-11ea-8346-a8ced8fbd476.PNG)
 
+Setelah angular, node js, dan lainnya terinstall, barulah kita membuat project baru seperti berikut
+
