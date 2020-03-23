@@ -26,4 +26,11 @@ ng -v
 Setelah angular, node js, dan lainnya terinstall, barulah kita membuat project baru seperti berikut
 ![asda](https://user-images.githubusercontent.com/62334243/77302600-2a0d8200-6d24-11ea-9d85-071991cf320a.PNG)
 
+setelah project berhasil dibuat, kita disuruh membuat file baru dengan nama "halaman-utama.html" pada folder 'app'
+![hal](https://user-images.githubusercontent.com/62334243/77304743-74dcc900-6d27-11ea-81f6-54992616f7cd.PNG)
+
+setelah itu edit pada file 'halaman-utama.html' seperti berikut
+![asdsa](https://user-images.githubusercontent.com/62334243/77304758-7a3a1380-6d27-11ea-84b2-12754d437d57.PNG)
+
+
 
