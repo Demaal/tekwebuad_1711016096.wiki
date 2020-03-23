@@ -24,4 +24,6 @@ ng -v
 ![Ang](https://user-images.githubusercontent.com/62334243/77300140-22e47500-6d20-11ea-8346-a8ced8fbd476.PNG)
 
 Setelah angular, node js, dan lainnya terinstall, barulah kita membuat project baru seperti berikut
+![asda](https://user-images.githubusercontent.com/62334243/77302600-2a0d8200-6d24-11ea-9d85-071991cf320a.PNG)
+
 
